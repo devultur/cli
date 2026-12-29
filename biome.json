@@ -45,7 +45,15 @@
 		}
 	},
 	"files": {
-		"includes": ["**", "!**/node_modules", "!**/dist", "!**/_generated", "!**/.wrangler", "!**/.changeset"]
+		"includes": [
+			"**",
+			"!**/node_modules",
+			"!**/dist",
+			"!**/_generated",
+			"!**/.wrangler",
+			"!**/.changeset",
+			"!CHANGELOG.md"
+		]
 	},
 	"vcs": {
 		"enabled": true,
