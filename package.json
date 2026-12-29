@@ -1,6 +1,6 @@
 {
 	"name": "devultur",
-	"version": "1.10.0",
+	"version": "1.11.0",
 	"description": "Devultur CLI: get an app ready to upload files, manage projects from the terminal or a coding agent (MCP), and sync static assets from CI.",
 	"keywords": [
 		"devultur",
